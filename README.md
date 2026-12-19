@@ -16,12 +16,10 @@ languages:
 
 interests:
   - Frontend Development
-  - TypeScript / JavaScript Ecosystem
+  - Game Development
   - Building Cool Things 🚀
 
 currently_learning:
-  - Tauri with Rust
-  - AI Agent
   - Game Development with Godot ❤
 ```
 
